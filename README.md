@@ -11,8 +11,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Akshay-PM-18&label=Profile%20Views&color=70a5fd&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/Akshay-PM-18?label=Followers&style=flat-square&color=bf91f3&labelColor=0d1117" alt="Followers" />
+  <img src="https://img.shields.io/badge/📞%20Phone-%2B91%209677278290-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="Phone" />
   <a href="mailto:akshayypm@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-akshayypm%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
